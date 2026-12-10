@@ -2207,3 +2207,34 @@ summary:focus-visible {
     }
 
 }
+/* Contact Form Success and Error Messages */
+
+#julie-form-status:empty {
+    display: none;
+}
+
+#julie-form-status {
+    margin-top: 15px;
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+#julie-form-status.form-success {
+    background: #142d28;
+    color: #86efac;
+    border: 1px solid #397b61;
+}
+
+#julie-form-status.form-error {
+    background: #351c24;
+    color: #fca5a5;
+    border: 1px solid #ef4444;
+}
+
+#julie-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
